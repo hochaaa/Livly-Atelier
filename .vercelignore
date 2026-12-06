@@ -1,0 +1,9 @@
+# 배포에 필요 없는 파일 (비밀 값이 든 .env.local은 절대 올라가지 않게)
+.env
+.env.local
+.env.*.local
+eval-results
+assets
+supabase
+tests
+dist

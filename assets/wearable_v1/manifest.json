@@ -1,0 +1,456 @@
+{
+ "canvas": [
+  512,
+  800
+ ],
+ "base": "character/base.png",
+ "items": [
+  {
+   "id": "D01",
+   "source": "IMG_4435.PNG",
+   "layer_url": "wearable/D01.png",
+   "layer_order": 40,
+   "alignment_shift": [
+    0,
+    0
+   ],
+   "status": "experimental",
+   "nontransparent_pixels": 75570
+  },
+  {
+   "id": "D03",
+   "source": "IMG_4436.PNG",
+   "layer_url": "wearable/D03.png",
+   "layer_order": 40,
+   "alignment_shift": [
+    0,
+    0
+   ],
+   "status": "experimental",
+   "nontransparent_pixels": 13178
+  },
+  {
+   "id": "D04",
+   "source": "IMG_4437.PNG",
+   "layer_url": "wearable/D04.png",
+   "layer_order": 40,
+   "alignment_shift": [
+    2,
+    3
+   ],
+   "status": "rerecorded",
+   "nontransparent_pixels": 25385,
+   "note": "화면 녹화에서 기본 아바타와 가장 잘 맞는 프레임으로 다시 추출 (2026-12-05)"
+  },
+  {
+   "id": "D05",
+   "source": "IMG_4438.PNG",
+   "layer_url": "wearable/D05.png",
+   "layer_order": 40,
+   "alignment_shift": [
+    1,
+    0
+   ],
+   "status": "experimental",
+   "nontransparent_pixels": 44596
+  },
+  {
+   "id": "D06",
+   "source": "IMG_4439.PNG",
+   "layer_url": "wearable/D06.png",
+   "layer_order": 40,
+   "alignment_shift": [
+    3,
+    3
+   ],
+   "status": "experimental",
+   "nontransparent_pixels": 43050
+  },
+  {
+   "id": "D07",
+   "source": "IMG_4440.PNG",
+   "layer_url": "wearable/D07.png",
+   "layer_order": 40,
+   "alignment_shift": [
+    1,
+    1
+   ],
+   "status": "experimental",
+   "nontransparent_pixels": 47836,
+   "note": "Includes yellow socks; render shoe layer after D07 (order 45)."
+  },
+  {
+   "id": "T01",
+   "source": "IMG_4441.PNG",
+   "layer_url": "wearable/T01.png",
+   "layer_order": 30,
+   "alignment_shift": [
+    3,
+    3
+   ],
+   "status": "experimental",
+   "nontransparent_pixels": 29349
+  },
+  {
+   "id": "T02",
+   "source": "IMG_4442.PNG",
+   "layer_url": "wearable/T02.png",
+   "layer_order": 30,
+   "alignment_shift": [
+    0,
+    0
+   ],
+   "status": "experimental",
+   "nontransparent_pixels": 28733
+  },
+  {
+   "id": "T03",
+   "source": "IMG_4443.PNG",
+   "layer_url": "wearable/T03.png",
+   "layer_order": 30,
+   "alignment_shift": [
+    2,
+    3
+   ],
+   "status": "experimental",
+   "nontransparent_pixels": 21929,
+   "note": "Manually traced pale sleeve outline; edges approximate."
+  },
+  {
+   "id": "T04",
+   "source": "IMG_4444.PNG",
+   "layer_url": "wearable/T04.png",
+   "layer_order": 30,
+   "alignment_shift": [
+    1,
+    1
+   ],
+   "status": "experimental",
+   "nontransparent_pixels": 16867
+  },
+  {
+   "id": "T05",
+   "source": "IMG_4445.PNG",
+   "layer_url": "wearable/T05.png",
+   "layer_order": 30,
+   "alignment_shift": [
+    2,
+    1
+   ],
+   "status": "rerecorded",
+   "nontransparent_pixels": 27050,
+   "note": "화면 녹화에서 기본 아바타와 가장 잘 맞는 프레임으로 다시 추출 (2026-12-05)"
+  },
+  {
+   "id": "T06",
+   "source": "IMG_4446.PNG",
+   "layer_url": "wearable/T06.png",
+   "layer_order": 30,
+   "alignment_shift": [
+    2,
+    3
+   ],
+   "status": "experimental",
+   "nontransparent_pixels": 23980
+  },
+  {
+   "id": "T07",
+   "source": "IMG_4447.PNG",
+   "layer_url": "wearable/T07.png",
+   "layer_order": 30,
+   "alignment_shift": [
+    1,
+    1
+   ],
+   "status": "experimental",
+   "nontransparent_pixels": 23968
+  },
+  {
+   "id": "B01",
+   "source": "IMG_4448.PNG",
+   "layer_url": "wearable/B01.png",
+   "layer_order": 40,
+   "alignment_shift": [
+    3,
+    3
+   ],
+   "status": "experimental",
+   "nontransparent_pixels": 29596
+  },
+  {
+   "id": "B02",
+   "source": "IMG_4449.PNG",
+   "layer_url": "wearable/B02.png",
+   "layer_order": 40,
+   "alignment_shift": [
+    1,
+    0
+   ],
+   "status": "experimental",
+   "nontransparent_pixels": 17754
+  },
+  {
+   "id": "B03",
+   "source": "IMG_4450.PNG",
+   "layer_url": "wearable/B03.png",
+   "layer_order": 40,
+   "alignment_shift": [
+    2,
+    3
+   ],
+   "status": "rerecorded",
+   "nontransparent_pixels": 11779,
+   "note": "화면 녹화에서 기본 아바타와 가장 잘 맞는 프레임으로 다시 추출 (2026-12-05)"
+  },
+  {
+   "id": "B04",
+   "source": "IMG_4451.PNG",
+   "layer_url": "wearable/B04.png",
+   "layer_order": 40,
+   "alignment_shift": [
+    1,
+    1
+   ],
+   "status": "experimental",
+   "nontransparent_pixels": 22385
+  },
+  {
+   "id": "B05",
+   "source": "IMG_4452.PNG",
+   "layer_url": "wearable/B05.png",
+   "layer_order": 40,
+   "alignment_shift": [
+    0,
+    0
+   ],
+   "status": "experimental",
+   "nontransparent_pixels": 27715,
+   "note": "Overalls render above top; arm contours are approximate."
+  },
+  {
+   "id": "B06",
+   "source": "IMG_4453.PNG",
+   "layer_url": "wearable/B06.png",
+   "layer_order": 40,
+   "alignment_shift": [
+    3,
+    3
+   ],
+   "status": "experimental",
+   "nontransparent_pixels": 35621,
+   "note": "Overalls render above top; arm contours are approximate."
+  },
+  {
+   "id": "B07",
+   "source": "IMG_4454.PNG",
+   "layer_url": "wearable/B07.png",
+   "layer_order": 40,
+   "alignment_shift": [
+    1,
+    0
+   ],
+   "status": "rerecorded",
+   "nontransparent_pixels": 15019,
+   "note": "화면 녹화에서 기본 아바타와 가장 잘 맞는 프레임으로 다시 추출 (2026-12-05)"
+  },
+  {
+   "id": "B08",
+   "source": "IMG_4455.PNG",
+   "layer_url": "wearable/B08.png",
+   "layer_order": 40,
+   "alignment_shift": [
+    1,
+    2
+   ],
+   "status": "rerecorded",
+   "nontransparent_pixels": 28915,
+   "note": "화면 녹화에서 기본 아바타와 가장 잘 맞는 프레임으로 다시 추출 (2026-12-05)"
+  },
+  {
+   "id": "S01",
+   "source": "IMG_4456.PNG",
+   "layer_url": "wearable/S01.png",
+   "layer_order": 20,
+   "alignment_shift": [
+    1,
+    1
+   ],
+   "status": "experimental",
+   "nontransparent_pixels": 7218
+  },
+  {
+   "id": "S02",
+   "source": "IMG_4457.PNG",
+   "layer_url": "wearable/S02.png",
+   "layer_order": 20,
+   "alignment_shift": [
+    2,
+    2
+   ],
+   "status": "experimental",
+   "nontransparent_pixels": 5202
+  },
+  {
+   "id": "S03",
+   "source": "IMG_4458.PNG",
+   "layer_url": "wearable/S03.png",
+   "layer_order": 20,
+   "alignment_shift": [
+    0,
+    0
+   ],
+   "status": "experimental",
+   "nontransparent_pixels": 5168
+  },
+  {
+   "id": "H01",
+   "source": "IMG_4459.PNG",
+   "layer_url": "wearable/H01.png",
+   "layer_order": 70,
+   "alignment_shift": [
+    0,
+    0
+   ],
+   "status": "experimental",
+   "nontransparent_pixels": 9174
+  },
+  {
+   "id": "H02",
+   "source": "IMG_4460.PNG",
+   "layer_url": "wearable/H02.png",
+   "layer_order": 70,
+   "alignment_shift": [
+    0,
+    0
+   ],
+   "status": "experimental",
+   "nontransparent_pixels": 20898
+  },
+  {
+   "id": "H03",
+   "source": "IMG_4461.PNG",
+   "layer_url": "wearable/H03.png",
+   "layer_order": 70,
+   "alignment_shift": [
+    0,
+    0
+   ],
+   "status": "experimental",
+   "nontransparent_pixels": 7225
+  },
+  {
+   "id": "H04",
+   "source": "IMG_4463.PNG",
+   "layer_url": "wearable/H04.png",
+   "layer_order": 70,
+   "alignment_shift": [
+    0,
+    0
+   ],
+   "status": "experimental",
+   "nontransparent_pixels": 2658
+  },
+  {
+   "id": "H05",
+   "source": "IMG_4465.PNG",
+   "layer_url": "wearable/H05.png",
+   "layer_order": 70,
+   "alignment_shift": [
+    0,
+    0
+   ],
+   "status": "experimental",
+   "nontransparent_pixels": 31223
+  },
+  {
+   "id": "H06",
+   "source": "IMG_4466.PNG",
+   "layer_url": "wearable/H06.png",
+   "layer_order": 70,
+   "alignment_shift": [
+    0,
+    0
+   ],
+   "status": "experimental",
+   "nontransparent_pixels": 52541
+  },
+  {
+   "id": "R01",
+   "source": "IMG_4468.PNG",
+   "layer_url": "wearable/R01.png",
+   "layer_order": 60,
+   "alignment_shift": [
+    1,
+    1
+   ],
+   "status": "experimental",
+   "nontransparent_pixels": 14625,
+   "note": "Handheld layer extracted from bare-arm reference; hand/sleeve occlusion may need per-outfit masking."
+  },
+  {
+   "id": "R02",
+   "source": "IMG_4469.PNG",
+   "layer_url": "wearable/R02.png",
+   "layer_order": 60,
+   "alignment_shift": [
+    2,
+    3
+   ],
+   "status": "rerecorded",
+   "nontransparent_pixels": 7473,
+   "note": "화면 녹화에서 기본 아바타와 가장 잘 맞는 프레임으로 다시 추출 (2026-12-05)"
+  },
+  {
+   "id": "R03",
+   "source": "IMG_4470.PNG",
+   "layer_url": "wearable/R03.png",
+   "layer_order": 60,
+   "alignment_shift": [
+    1,
+    1
+   ],
+   "status": "experimental",
+   "nontransparent_pixels": 3858,
+   "note": "Handheld layer extracted from bare-arm reference; hand/sleeve occlusion may need per-outfit masking."
+  },
+  {
+   "id": "A01",
+   "source": "IMG_4471.PNG",
+   "layer_url": "wearable/A01.png",
+   "layer_order": 50,
+   "alignment_shift": [
+    2,
+    2
+   ],
+   "status": "experimental",
+   "nontransparent_pixels": 3778
+  },
+  {
+   "id": "A02",
+   "source": "IMG_4472.PNG",
+   "layer_url": "wearable/A02.png",
+   "layer_order": 5,
+   "alignment_shift": [
+    2,
+    3
+   ],
+   "status": "experimental",
+   "nontransparent_pixels": 583,
+   "note": "Render behind base, order 5. Only visible tail pixels available."
+  }
+ ],
+ "extra_source": "IMG_4467.PNG (face accessory, not in 36 item list)",
+ "base_order": 10,
+ "conditional_order": {
+  "D07": {
+   "shoes": 45
+  }
+ },
+ "rendering_notes": [
+  "All PNGs are 512x800 RGBA, common crop x350 y540.",
+  "Experimental screenshot-derived layers; not official game assets.",
+  "D02 missing; use thumbnail fallback.",
+  "Base contains default underwear.",
+  "Pose changes, pale garments, concealed pixels and occlusion may leave artifacts."
+ ]
+}
