@@ -13,6 +13,7 @@ import { useSession } from '../lib/session';
 import { supabase } from '../lib/supabase';
 import { useToast } from '../lib/toast';
 import { useSavedToggle } from '../lib/useSavedToggle';
+import { displayAccount } from '../lib/username';
 
 const SAVE_DELAY_MS = 600; // 연속으로 갈아입을 때는 마지막 상태만 저장
 const UNDO_LIMIT = 20;
@@ -112,7 +113,7 @@ export function HomePage() {
           </button>
           {menuOpen && (
             <div className="menu__pop" role="menu">
-              <p className="menu__label">{session?.user.email}</p>
+              <p className="menu__label">{displayAccount(session?.user.email)}</p>
               <hr />
               <button role="menuitem" onClick={() => supabase.auth.signOut()}>
                 로그아웃

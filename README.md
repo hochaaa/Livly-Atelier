@@ -6,7 +6,7 @@
 "귀엽게", "가을 느낌"처럼 원하는 분위기를 말하면 AI가 옷장 안에서 코디 3개를 골라 이유와 함께 보여 주고,
 마음에 드는 코디는 바로 갈아입거나 저장해 둘 수 있습니다. ENSAPIA 해커톤 제출작입니다.
 
-**데모: https://livly-atelier.vercel.app** (가입하면 아이템 35개가 담긴 옷장이 바로 지급됩니다)
+**데모: https://livly-atelier.vercel.app** (아이디·비밀번호로 가입하면 아이템 35개가 담긴 옷장이 바로 지급됩니다)
 
 ![Livly Atelier](public/og.png)
 
@@ -94,7 +94,7 @@ docs/                     서비스 플로우 이미지
 ### 1. Supabase 준비 (한 번만)
 
 1. Supabase **SQL Editor**에서 `supabase/schema.sql` 전체를 실행합니다. (테이블, RLS, 아이템 시드, 가입 시 옷장 지급 트리거. 여러 번 실행해도 안전)
-2. **Authentication → Sign In / Providers → Email**에서 이메일 확인 사용 여부를 정합니다. 끄면 가입 즉시 로그인됩니다.
+2. **Authentication → Sign In / Providers → Email**에서 **Confirm email을 끕니다.** 앱은 아이디·비밀번호로 가입하고, 아이디를 메일이 가지 않는 내부 주소(`아이디@users.livly-atelier.invalid`)로 바꿔 Supabase Auth에 저장하기 때문입니다.
 3. **Authentication → URL Configuration**에 배포 주소와 `http://localhost:5173/**`를 등록합니다.
 
 ### 2. 환경 변수 (`.env.local`, `.env.example` 참고)

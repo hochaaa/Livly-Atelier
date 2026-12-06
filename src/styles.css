@@ -377,6 +377,11 @@ textarea {
 textarea:focus {
   border-color: var(--gold);
 }
+.field__hint {
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--ink-2);
+}
 .form-msg {
   margin: 0;
   font-size: 13px;

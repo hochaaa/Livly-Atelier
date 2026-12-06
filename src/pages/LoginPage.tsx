@@ -3,36 +3,38 @@ import { Brand } from '../components/ui';
 import { supabase } from '../lib/supabase';
 import { CATALOG } from '../../shared/catalog';
 import { IdleAvatar } from '../components/IdleAvatar';
+import { isValidUsername, toAuthEmail } from '../lib/username';
 
 const LOGIN_OUTFIT = { onepiece: 'D07', shoes: 'S01' };
 
 export function LoginPage() {
   const [mode, setMode] = useState<'signin' | 'signup'>('signin');
-  const [email, setEmail] = useState('');
+  const [username, setUsername] = useState('');
   const [password, setPassword] = useState('');
   const [busy, setBusy] = useState(false);
   const [message, setMessage] = useState<string | null>(null);
 
   async function submit(e: FormEvent) {
     e.preventDefault();
-    setBusy(true);
     setMessage(null);
+    if (mode === 'signup' && !isValidUsername(username)) {
+      setMessage('아이디는 영문 소문자, 숫자, 밑줄(_)로 4~20자로 만들어 주세요.');
+      return;
+    }
+    // 아이디는 내부 주소로 바꿔 Supabase Auth에 넘긴다. 로그인에서는 예전 이메일 계정('@' 포함)도 받는다.
+    const email = toAuthEmail(username);
+    setBusy(true);
     const { data, error } =
       mode === 'signin'
         ? await supabase.auth.signInWithPassword({ email, password })
-        : await supabase.auth.signUp({
-            email,
-            password,
-            // 가입 확인 메일의 링크가 지금 접속한 주소(로컬 또는 배포 주소)로 돌아오게 한다
-            options: { emailRedirectTo: window.location.origin },
-          });
+        : await supabase.auth.signUp({ email, password });
     setBusy(false);
     if (error) {
       setMessage(translate(error.message));
       return;
     }
     if (mode === 'signup' && !data.session) {
-      setMessage('가입 확인 메일을 보냈어요. 메일의 링크를 누른 뒤 로그인해 주세요.');
+      setMessage('가입은 완료됐어요. 로그인 탭에서 로그인해 주세요.');
     }
   }
 
@@ -57,8 +59,19 @@ export function LoginPage() {
           </button>
         </div>
         <label className="field">
-          <span>이메일</span>
-          <input type="email" autoComplete="email" required value={email} onChange={(e) => setEmail(e.target.value)} />
+          <span>아이디</span>
+          <input
+            type="text"
+            autoComplete="username"
+            autoCapitalize="none"
+            autoCorrect="off"
+            spellCheck={false}
+            maxLength={mode === 'signup' ? 20 : 100}
+            required
+            value={username}
+            onChange={(e) => setUsername(e.target.value)}
+          />
+          {mode === 'signup' && <small className="field__hint">영문 소문자, 숫자, 밑줄(_)로 4~20자</small>}
         </label>
         <label className="field">
           <span>비밀번호</span>
@@ -82,9 +95,10 @@ export function LoginPage() {
 }
 
 function translate(msg: string): string {
-  if (/invalid login credentials/i.test(msg)) return '이메일 또는 비밀번호가 맞지 않아요.';
-  if (/already registered/i.test(msg)) return '이미 가입된 이메일이에요. 로그인해 주세요.';
-  if (/email not confirmed/i.test(msg)) return '이메일 인증이 아직 끝나지 않았어요. 받은 메일의 링크를 눌러 주세요.';
+  if (/invalid login credentials/i.test(msg)) return '아이디 또는 비밀번호가 맞지 않아요.';
+  if (/already registered|already exists/i.test(msg)) return '이미 사용 중인 아이디예요. 다른 아이디를 써 주세요.';
+  if (/email not confirmed/i.test(msg)) return '계정 확인이 아직 끝나지 않았어요. 잠시 후 다시 시도해 주세요.';
   if (/password/i.test(msg)) return '비밀번호는 6자 이상이어야 해요.';
-  return msg;
+  if (/rate limit|too many/i.test(msg)) return '요청이 너무 많아요. 잠시 후 다시 시도해 주세요.';
+  return '로그인 중 문제가 생겼어요. 잠시 후 다시 시도해 주세요.';
 }
