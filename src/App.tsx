@@ -1,9 +1,10 @@
-import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom';
+import { BrowserRouter, Navigate, Route, Routes, useLocation } from 'react-router-dom';
 import { Spinner } from './components/ui';
 import { SessionProvider, useSession } from './lib/session';
 import { isConfigured } from './lib/supabase';
 import { DialogProvider } from './lib/dialog';
 import { ToastProvider } from './lib/toast';
+import { BlindPage } from './pages/BlindPage';
 import { HomePage } from './pages/HomePage';
 import { LoginPage } from './pages/LoginPage';
 import { RecommendPage } from './pages/RecommendPage';
@@ -28,6 +29,9 @@ export function App() {
 
 function AppRoutes() {
   const { session, ready } = useSession();
+  const { pathname } = useLocation();
+  // 블라인드 코디 평가 페이지: 친구도 로그인 없이 평가할 수 있게 세션 확인보다 먼저 연다
+  if (pathname.startsWith('/blind')) return <BlindPage />;
   if (!ready)
     return (
       <div className="center-fill">

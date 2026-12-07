@@ -1336,3 +1336,155 @@ textarea:focus {
     transition: none !important;
   }
 }
+
+/* ------------------------------------------------------------------ blind evaluation (/blind) */
+.blind {
+  display: grid;
+  gap: 14px;
+  align-content: start;
+}
+.blind__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 14px;
+}
+.blind__tag {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--gold-d);
+  background: var(--gold-l);
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+.blind__title {
+  margin: 8px 0 0;
+  font-size: 20px;
+  line-height: 1.4;
+}
+.blind__lead {
+  margin: 0;
+  line-height: 1.6;
+}
+.blind__rules {
+  margin: 0;
+  padding: 12px 14px;
+  list-style: none;
+  display: grid;
+  gap: 6px;
+  background: var(--card);
+  border-radius: 14px;
+  box-shadow: var(--shadow);
+}
+.blind__rules b {
+  display: inline-block;
+  width: 40px;
+}
+.blind__note {
+  margin: 0;
+  font-size: 13px;
+  color: var(--ink-2);
+}
+.blind__progress {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ink-2);
+  padding-top: 4px;
+}
+.blind__bar {
+  height: 6px;
+  border-radius: 999px;
+  background: var(--line);
+  overflow: hidden;
+}
+.blind__bar i {
+  display: block;
+  height: 100%;
+  background: var(--gold);
+  transition: width 0.2s ease;
+}
+.blind__request {
+  background: var(--warn);
+  border-radius: 14px;
+  padding: 10px 14px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+.blind__request span {
+  display: block;
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--ink-2);
+}
+.blind__outfit {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: 12px;
+  align-items: center;
+  background: var(--card);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 12px;
+}
+.blind__avatar .avatar {
+  width: 100%;
+  max-height: 42dvh;
+}
+.blind__outfit .item-list__cat {
+  width: auto;
+  min-width: 64px;
+}
+.blind__outfit .item-list li {
+  flex-direction: column;
+  gap: 0;
+}
+.blind__grades {
+  display: grid;
+  gap: 8px;
+}
+.blind__grade {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  text-align: left;
+  border: 1.5px solid var(--line);
+  border-radius: 14px;
+  padding: 12px 14px;
+  background: var(--card);
+  color: var(--ink);
+  font: inherit;
+}
+.blind__grade b {
+  width: 36px;
+  flex: none;
+}
+.blind__grade span {
+  font-size: 13.5px;
+  color: var(--ink-2);
+}
+.blind__grade.is-on {
+  border-color: var(--gold);
+  background: var(--gold-l);
+}
+.blind__grade--g b {
+  color: #3f8a5a;
+}
+.blind__grade--s b {
+  color: var(--gold-d);
+}
+.blind__grade--b b {
+  color: #b4533f;
+}
+.blind__nav {
+  display: flex;
+  justify-content: space-between;
+}
+.blind__result {
+  font: 12px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace;
+  width: 100%;
+  box-sizing: border-box;
+}

@@ -10,7 +10,8 @@
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "upload:wearables": "node scripts/upload-wearables.mjs",
-    "eval": "node scripts/eval-recommend.mjs"
+    "eval": "node scripts/eval-recommend.mjs",
+    "blind:make": "node scripts/blind-make.mjs"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.120.0",

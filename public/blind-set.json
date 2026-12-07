@@ -1,0 +1,649 @@
+{
+ "setId": "blind-20261207-1140",
+ "requests": [
+  {
+   "id": "cute",
+   "label": "귀여운 (키워드 선택)"
+  },
+  {
+   "id": "vintage",
+   "label": "빈티지 (키워드 선택)"
+  },
+  {
+   "id": "casual",
+   "label": "캐주얼 (키워드 선택)"
+  },
+  {
+   "id": "autumn",
+   "label": "가을 느낌 (키워드 선택)"
+  },
+  {
+   "id": "lovely",
+   "label": "러블리한 코디 추천해 줘"
+  },
+  {
+   "id": "cute-vintage",
+   "label": "귀엽고 빈티지한 코디"
+  },
+  {
+   "id": "street",
+   "label": "힙한 스트릿 스포티룩"
+  },
+  {
+   "id": "gothic",
+   "label": "어둡고 고딕한 분위기로 입혀줘"
+  },
+  {
+   "id": "party",
+   "label": "친구 생일 파티에 입고 갈 파티룩"
+  },
+  {
+   "id": "sea",
+   "label": "여름 바다 느낌으로 시원하게"
+  }
+ ],
+ "outfits": [
+  {
+   "id": "o01",
+   "request": "cute",
+   "items": {
+    "onepiece": "D06",
+    "shoes": "S02",
+    "head": "H04"
+   }
+  },
+  {
+   "id": "o02",
+   "request": "cute",
+   "items": {
+    "onepiece": "D03",
+    "head": "H06",
+    "body": "A02"
+   }
+  },
+  {
+   "id": "o03",
+   "request": "cute",
+   "items": {
+    "onepiece": "D07",
+    "shoes": "S03",
+    "head": "H04",
+    "right_hand": "R01"
+   }
+  },
+  {
+   "id": "o04",
+   "request": "cute",
+   "items": {
+    "onepiece": "D04",
+    "shoes": "S02",
+    "head": "H02",
+    "right_hand": "R02"
+   }
+  },
+  {
+   "id": "o05",
+   "request": "cute",
+   "items": {
+    "top": "T04",
+    "bottom": "B04",
+    "shoes": "S03",
+    "head": "H03",
+    "right_hand": "R03"
+   }
+  },
+  {
+   "id": "o06",
+   "request": "cute",
+   "items": {
+    "top": "T07",
+    "bottom": "B03",
+    "shoes": "S03",
+    "head": "H04",
+    "right_hand": "R01"
+   }
+  },
+  {
+   "id": "o07",
+   "request": "vintage",
+   "items": {
+    "top": "T04",
+    "bottom": "B07",
+    "shoes": "S01",
+    "right_hand": "R03",
+    "body": "A02"
+   }
+  },
+  {
+   "id": "o08",
+   "request": "vintage",
+   "items": {
+    "top": "T02",
+    "bottom": "B01",
+    "shoes": "S02",
+    "head": "H05",
+    "right_hand": "R02"
+   }
+  },
+  {
+   "id": "o09",
+   "request": "vintage",
+   "items": {
+    "onepiece": "D07",
+    "shoes": "S02",
+    "head": "H03",
+    "right_hand": "R01"
+   }
+  },
+  {
+   "id": "o10",
+   "request": "vintage",
+   "items": {
+    "onepiece": "D03",
+    "shoes": "S01",
+    "head": "H04",
+    "right_hand": "R01"
+   }
+  },
+  {
+   "id": "o11",
+   "request": "vintage",
+   "items": {
+    "onepiece": "D04",
+    "shoes": "S01",
+    "head": "H02",
+    "right_hand": "R02"
+   }
+  },
+  {
+   "id": "o12",
+   "request": "vintage",
+   "items": {
+    "top": "T03",
+    "bottom": "B06",
+    "shoes": "S02",
+    "head": "H04",
+    "right_hand": "R02"
+   }
+  },
+  {
+   "id": "o13",
+   "request": "casual",
+   "items": {
+    "top": "T05",
+    "bottom": "B02",
+    "shoes": "S03",
+    "head": "H04"
+   }
+  },
+  {
+   "id": "o14",
+   "request": "casual",
+   "items": {
+    "onepiece": "D01",
+    "shoes": "S03",
+    "head": "H04"
+   }
+  },
+  {
+   "id": "o15",
+   "request": "casual",
+   "items": {
+    "top": "T05",
+    "bottom": "B08",
+    "shoes": "S02",
+    "head": "H05"
+   }
+  },
+  {
+   "id": "o16",
+   "request": "casual",
+   "items": {
+    "top": "T03",
+    "bottom": "B06",
+    "shoes": "S03"
+   }
+  },
+  {
+   "id": "o17",
+   "request": "casual",
+   "items": {
+    "top": "T04",
+    "bottom": "B03",
+    "shoes": "S03",
+    "head": "H05",
+    "body": "A01"
+   }
+  },
+  {
+   "id": "o18",
+   "request": "casual",
+   "items": {
+    "top": "T01",
+    "bottom": "B02",
+    "shoes": "S01",
+    "head": "H06"
+   }
+  },
+  {
+   "id": "o19",
+   "request": "autumn",
+   "items": {
+    "onepiece": "D04",
+    "shoes": "S01",
+    "head": "H02",
+    "right_hand": "R02"
+   }
+  },
+  {
+   "id": "o20",
+   "request": "autumn",
+   "items": {
+    "top": "T03",
+    "bottom": "B03",
+    "shoes": "S02",
+    "head": "H02",
+    "right_hand": "R03",
+    "body": "A02"
+   }
+  },
+  {
+   "id": "o21",
+   "request": "autumn",
+   "items": {
+    "top": "T07",
+    "bottom": "B07",
+    "shoes": "S01",
+    "head": "H05",
+    "body": "A02"
+   }
+  },
+  {
+   "id": "o22",
+   "request": "autumn",
+   "items": {
+    "onepiece": "D01",
+    "shoes": "S01",
+    "head": "H01",
+    "right_hand": "R01"
+   }
+  },
+  {
+   "id": "o23",
+   "request": "autumn",
+   "items": {
+    "top": "T02",
+    "bottom": "B03",
+    "shoes": "S01",
+    "head": "H02",
+    "right_hand": "R02"
+   }
+  },
+  {
+   "id": "o24",
+   "request": "autumn",
+   "items": {
+    "top": "T07",
+    "bottom": "B04",
+    "shoes": "S02",
+    "head": "H03",
+    "right_hand": "R01"
+   }
+  },
+  {
+   "id": "o25",
+   "request": "lovely",
+   "items": {
+    "top": "T07",
+    "bottom": "B01",
+    "shoes": "S01",
+    "head": "H02"
+   }
+  },
+  {
+   "id": "o26",
+   "request": "lovely",
+   "items": {
+    "top": "T05",
+    "bottom": "B02",
+    "shoes": "S01",
+    "head": "H01"
+   }
+  },
+  {
+   "id": "o27",
+   "request": "lovely",
+   "items": {
+    "onepiece": "D06",
+    "shoes": "S02",
+    "head": "H04",
+    "body": "A01"
+   }
+  },
+  {
+   "id": "o28",
+   "request": "lovely",
+   "items": {
+    "top": "T07",
+    "bottom": "B08",
+    "head": "H02",
+    "right_hand": "R01"
+   }
+  },
+  {
+   "id": "o29",
+   "request": "lovely",
+   "items": {
+    "top": "T02",
+    "bottom": "B02",
+    "shoes": "S02",
+    "head": "H02"
+   }
+  },
+  {
+   "id": "o30",
+   "request": "lovely",
+   "items": {
+    "onepiece": "D04",
+    "shoes": "S02",
+    "head": "H02",
+    "right_hand": "R02"
+   }
+  },
+  {
+   "id": "o31",
+   "request": "cute-vintage",
+   "items": {
+    "top": "T03",
+    "bottom": "B06",
+    "shoes": "S02",
+    "head": "H04"
+   }
+  },
+  {
+   "id": "o32",
+   "request": "cute-vintage",
+   "items": {
+    "onepiece": "D07",
+    "shoes": "S01",
+    "head": "H05",
+    "right_hand": "R01"
+   }
+  },
+  {
+   "id": "o33",
+   "request": "cute-vintage",
+   "items": {
+    "top": "T04",
+    "bottom": "B04",
+    "shoes": "S02",
+    "head": "H01"
+   }
+  },
+  {
+   "id": "o34",
+   "request": "cute-vintage",
+   "items": {
+    "onepiece": "D04",
+    "shoes": "S01",
+    "head": "H02",
+    "right_hand": "R01"
+   }
+  },
+  {
+   "id": "o35",
+   "request": "cute-vintage",
+   "items": {
+    "top": "T01",
+    "bottom": "B05",
+    "shoes": "S01",
+    "head": "H03"
+   }
+  },
+  {
+   "id": "o36",
+   "request": "cute-vintage",
+   "items": {
+    "top": "T02",
+    "bottom": "B01",
+    "shoes": "S02",
+    "head": "H03",
+    "right_hand": "R02"
+   }
+  },
+  {
+   "id": "o37",
+   "request": "street",
+   "items": {
+    "top": "T01",
+    "bottom": "B05",
+    "shoes": "S02",
+    "head": "H03",
+    "right_hand": "R03"
+   }
+  },
+  {
+   "id": "o38",
+   "request": "street",
+   "items": {
+    "top": "T06",
+    "bottom": "B07",
+    "shoes": "S03",
+    "right_hand": "R03"
+   }
+  },
+  {
+   "id": "o39",
+   "request": "street",
+   "items": {
+    "top": "T05",
+    "bottom": "B04",
+    "shoes": "S02",
+    "head": "H06",
+    "right_hand": "R02"
+   }
+  },
+  {
+   "id": "o40",
+   "request": "street",
+   "items": {
+    "top": "T07",
+    "bottom": "B08",
+    "shoes": "S03",
+    "right_hand": "R03"
+   }
+  },
+  {
+   "id": "o41",
+   "request": "street",
+   "items": {
+    "onepiece": "D06",
+    "shoes": "S03",
+    "head": "H04"
+   }
+  },
+  {
+   "id": "o42",
+   "request": "street",
+   "items": {
+    "top": "T07",
+    "bottom": "B04",
+    "shoes": "S01",
+    "head": "H05"
+   }
+  },
+  {
+   "id": "o43",
+   "request": "gothic",
+   "items": {
+    "top": "T03",
+    "bottom": "B06",
+    "head": "H01"
+   }
+  },
+  {
+   "id": "o44",
+   "request": "gothic",
+   "items": {
+    "onepiece": "D01",
+    "shoes": "S01",
+    "head": "H02"
+   }
+  },
+  {
+   "id": "o45",
+   "request": "gothic",
+   "items": {
+    "top": "T03",
+    "bottom": "B05",
+    "shoes": "S01",
+    "head": "H05"
+   }
+  },
+  {
+   "id": "o46",
+   "request": "gothic",
+   "items": {
+    "top": "T07",
+    "bottom": "B05",
+    "shoes": "S03",
+    "head": "H04",
+    "right_hand": "R03"
+   }
+  },
+  {
+   "id": "o47",
+   "request": "gothic",
+   "items": {
+    "onepiece": "D06",
+    "shoes": "S02",
+    "head": "H04"
+   }
+  },
+  {
+   "id": "o48",
+   "request": "gothic",
+   "items": {
+    "top": "T04",
+    "bottom": "B02",
+    "shoes": "S02",
+    "head": "H02"
+   }
+  },
+  {
+   "id": "o49",
+   "request": "party",
+   "items": {
+    "top": "T05",
+    "bottom": "B01",
+    "shoes": "S01",
+    "right_hand": "R02"
+   }
+  },
+  {
+   "id": "o50",
+   "request": "party",
+   "items": {
+    "onepiece": "D04",
+    "shoes": "S01",
+    "head": "H02",
+    "right_hand": "R01"
+   }
+  },
+  {
+   "id": "o51",
+   "request": "party",
+   "items": {
+    "top": "T04",
+    "bottom": "B06",
+    "shoes": "S02"
+   }
+  },
+  {
+   "id": "o52",
+   "request": "party",
+   "items": {
+    "top": "T03",
+    "bottom": "B04",
+    "shoes": "S02",
+    "head": "H04"
+   }
+  },
+  {
+   "id": "o53",
+   "request": "party",
+   "items": {
+    "top": "T04",
+    "bottom": "B01",
+    "shoes": "S01",
+    "head": "H05",
+    "right_hand": "R03"
+   }
+  },
+  {
+   "id": "o54",
+   "request": "party",
+   "items": {
+    "onepiece": "D06",
+    "shoes": "S02",
+    "head": "H04"
+   }
+  },
+  {
+   "id": "o55",
+   "request": "sea",
+   "items": {
+    "top": "T06",
+    "bottom": "B06",
+    "shoes": "S03",
+    "head": "H05"
+   }
+  },
+  {
+   "id": "o56",
+   "request": "sea",
+   "items": {
+    "top": "T04",
+    "bottom": "B06",
+    "head": "H05"
+   }
+  },
+  {
+   "id": "o57",
+   "request": "sea",
+   "items": {
+    "top": "T06",
+    "bottom": "B07",
+    "shoes": "S03"
+   }
+  },
+  {
+   "id": "o58",
+   "request": "sea",
+   "items": {
+    "top": "T07",
+    "bottom": "B05",
+    "shoes": "S02"
+   }
+  },
+  {
+   "id": "o59",
+   "request": "sea",
+   "items": {
+    "onepiece": "D06",
+    "shoes": "S03",
+    "head": "H03"
+   }
+  },
+  {
+   "id": "o60",
+   "request": "sea",
+   "items": {
+    "top": "T01",
+    "bottom": "B04",
+    "shoes": "S02",
+    "head": "H04"
+   }
+  }
+ ]
+}
